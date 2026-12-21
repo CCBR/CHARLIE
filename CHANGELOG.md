@@ -1,5 +1,7 @@
 ## CHARLIE development version
 
+- Align seven fallback container image tags with the default profile, including CLEAR `v2.0.1`. (#166, @kelly-sovacool)
+
 ## CHARLIE 0.13.1
 
 - Pin `ccbr_tools` to v0.7. (#161, @kelly-sovacool)
