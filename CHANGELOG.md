@@ -1,6 +1,7 @@
 ## CHARLIE development version
 
 - Align seven fallback container image tags with the default profile, including CLEAR `v2.0.1`. (#166, @kelly-sovacool)
+- Use one set of default container images across all platforms and fix Snakemake profile loading on unrecognized platforms. (#167, @kelly-sovacool)
 
 ## CHARLIE 0.13.1
 
