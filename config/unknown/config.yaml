@@ -117,7 +117,7 @@ containers:
   circexplorer: "docker://nciccbr/ccbr_circexplorer:v1.0"
   circRNA_finder: "docker://nciccbr/charlie_circrna_finder:v1.0.1"
   ciri: "docker://nciccbr/charlie_ciri2:v1.0.1"
-  # Keep the legacy pin pending parity validation (Bowtie 1.1.2 vs Dockers2 v2.0.1's 1.2.3; see CCBR/CHARLIE#165).
+  # Legacy CLEAR image (Bowtie 1.2.3); rebuilt in Dockers2 with identical software versions (CCBR/Dockers2#760).
   clear: "docker://nciccbr/ccbr_clear:2"
   cutadapt: "docker://nciccbr/charlie_cutadapt_fqfilter:v1.0.1"
   dcc: "docker://nciccbr/charlie_dcc:v0.2.1"
